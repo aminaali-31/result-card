@@ -1,0 +1,195 @@
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(221, 100%, 96%);
+    font-family: "Hanken Grotesk", sans-serif;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+.card{
+    display: flex;
+    max-width: 700px;
+    min-height: 450px;
+    background-color: white;
+    border-radius: 20px;
+}
+.result, .summary {
+  flex: 0 0 50%;
+}
+.result{
+    background: linear-gradient(to top, hsl(241, 81%, 54%),hsl(252, 100%, 67%));
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.result h1{
+    margin-bottom: 30px;
+    font-size: 20px;
+    color:hsl(241, 100%, 89%);
+
+}
+.circle {
+  box-sizing: border-box;
+  padding: 5px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle at top, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white; /* Ensures text is visible */
+}
+.circle h2{
+    font-size: 50px;
+    font-weight: 800;
+    margin: 0;
+}
+.circle p{
+    color:hsl(241, 100%, 89%);
+    margin-top: 0;
+    font-weight: 700;
+    margin: 2px;
+}
+.result h2{
+    color: white;
+    font-weight: 700;
+    margin: 5px;
+}
+.result p{
+    color:hsl(241, 100%, 89%);
+    font-weight: 500;
+    font-size: 17px;
+    padding: 5px 30px;
+}
+.summary{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 40px;
+}
+.summary h1{
+    color:hsl(224, 30%, 27%);
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    align-self: flex-start;
+}
+.react{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    background-color: hsla(0, 100%, 67%,0.05);
+    border-radius: 10px;
+    padding: 0px 5px;
+    margin: 5px;
+}
+.react h2{
+    font-size: 17px;
+    color:hsla(0, 100%, 67%,0.8);
+    padding: 2px 5px;
+}
+p{
+    color:hsl(224, 30%, 27%);
+    font-weight: 800;
+    margin-left: auto;
+    padding-right: 5px;
+    
+}
+span{
+    font-weight: 500;
+    color:hsl(241, 100%, 89%)
+}
+.mem{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    background-color: hsla(0, 100%, 67%,0.03);
+    border-radius: 10px;
+    padding: 0px 10px;
+    margin: 5px;
+}
+.mem h2{
+    font-size: 17px;
+    color:hsla(39, 100%, 56%,0.8);
+    padding: 2px 10px;
+}
+.ver{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    background-color: hsla(166, 100%, 37%,0.05);
+    border-radius: 10px;
+    padding: 0px 5px;
+    margin: 5px;
+}
+.ver h2{
+    font-size: 17px;
+    color:hsla(166, 100%, 37%,0.8);
+    padding: 2px 10px;
+}
+.vis{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    background-color: hsl(234, 85%, 45%,0.05);
+    border-radius: 10px;
+    padding: 0px 5px;
+    margin: 5px;
+}
+.vis h2{
+    font-size: 17px;
+    color:hsla(234, 85%, 45%,0.8);
+    padding: 2px 10px;
+}
+button{
+    font-size: 16px;
+    height: 50px;
+    width: 250px;
+    padding: 5px;
+    font-weight: 700;
+    margin-top:20px;
+    color:white;
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 25px;
+    border:none;
+    cursor: pointer
+}
+button:hover{
+    background:linear-gradient(to bottom,hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+}
+
+@media only screen and (max-width: 375px){
+    body{
+        margin: 0px;
+    }
+    .card{
+        flex-direction: column;
+    }
+    .result{
+        border-top-left-radius: 0px;
+        border-top-right-radius: 0px;
+    }
+    .summary{
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 10px 20px;
+    }
+}
